@@ -37,6 +37,19 @@
 
 ## 快速使用
 
+仓库地址：
+
+```text
+https://github.com/degraziabuernw531-wq/shuaishuai-ei-academic-writing-skill
+```
+
+从 GitHub 克隆后安装到 Codex skills 目录：
+
+```powershell
+git clone https://github.com/degraziabuernw531-wq/shuaishuai-ei-academic-writing-skill.git
+Copy-Item -Recurse -Force ".\shuaishuai-ei-academic-writing-skill" "$env:USERPROFILE\.codex\skills\论文-科研写作审稿基准"
+```
+
 把整个目录复制到 Codex skills 目录：
 
 ```bash
@@ -63,7 +76,7 @@ Copy-Item -Recurse -Force ".\论文-科研写作审稿基准" "$env:USERPROFILE\
 当用户提供 LaTeX、Markdown、BibTeX 或论文目录时，可联动本地扫描脚本：
 
 ```bash
-python "%USERPROFILE%\.codex\skills\论文-证据与引用防幻觉\scripts\scan_citations.py" path\to\paper_or_project
+python "%USERPROFILE%\.codex\skills\论文-证据与引用防幻觉\scripts\scan_citations.py" ".\path\to\paper_or_project"
 ```
 
 扫描只能发现明显引用卫生问题，不能替代 DOI、Crossref、Google Scholar、PubMed、arXiv、出版社页面或期刊官网核验。
