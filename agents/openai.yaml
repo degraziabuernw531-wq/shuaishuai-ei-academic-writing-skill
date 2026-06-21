@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文-科研写作审稿基准"
+  short_description: "按权威来源审查科研论文结构、证据链、引用可靠性和表达质量"
+  default_prompt: "调用 $论文-科研写作审稿基准，按科研写作审稿基准检查这份论文草稿。"
